@@ -1,0 +1,18 @@
+{
+  "name": "clippers",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "ffmpeg:copy": "node scripts/copy-ffmpeg.mjs",
+    "dev": "npm run ffmpeg:copy && vite --host 0.0.0.0 --port 3000",
+    "build": "npm run ffmpeg:copy && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000"
+  },
+  "devDependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/util": "^0.12.2",
+    "vite": "^8.4.4"
+  }
+}
